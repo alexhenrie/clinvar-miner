@@ -304,7 +304,7 @@
 505008	Centre for Reproductive Medicine and Andrology; University of Münster	DEU
 505068	Medical Molecular Genetics; University of Birmingham	GBR
 505099	Section on Translational Neuroscience; Molecular Medicine Program; NICHD; National Institutes of Health	USA
-505100	Molecular Genetics and Enzymology; National Research Centre	EGY
+505100	Dept of Molecular Genetics and Enzymology; National Research Centre	EGY
 505114	The Institute of Human Genetics; Galilee Medical Center	ISR
 505150	Institute of Human Genetics, FAU Erlangen; Friedrich-Alexander-Universität Erlangen-Nürnberg	DEU
 505157	Center for Genetic Medicine Research; Children's National Medical Center	USA
@@ -789,7 +789,7 @@
 505990	IntelligeneCG	USA
 505991	Kasturba Medical College, Manipal; Kasturba Medical College, Manipal, Manipal Academy of Higher Education, Manipal, India	IND
 505993	Daryl Scott Lab; Baylor College of Medicine	USA
-505994	Neurogenetics Laboratory - MEYER; AOU Meyer	ITA
+505994	Neurogenetics Laboratory - MEYER; Aou Meyer	ITA
 505995	Lab of Molecular Dermatology; University Medical Center Freiburg	DEU
 505996	Cardiogenetics; Center of Medical Genetics, Antwerp, Belgium	BEL
 505997	MVZ Praenatalmedizin und Genetik Nuernberg	DEU
@@ -1829,7 +1829,7 @@
 507622	MNM Diagnostics	POL
 507623	Clinical Genomics and Bioinformatics Laboratory; Pirogov Russian National Research Medical University	RUS
 507625	Roden Lab; Vanderbilt University Medical Center	USA
-507627	Molecular Genetics of Inherited Kidney Disorders Laboratory; Garvan Institute of Medical Research	AUS
+507627	Molecular Genetics of Inherited Kidney Disorders Laboratory; Garvan Institute Of Medical Research	AUS
 507629	Molecular Section; Niloo Genom lab	IRN
 507630	Laboratory of Genomics, College of Natural Sciences; Kyungpook National University	KOR
 507631	Arkana Molecular Diagnostic Laboratory; Arkana Laboratories	USA
@@ -2295,7 +2295,7 @@
 508414	GreenArray Genomic Research & Solutions of Accurate Diagnostic Private Limited	IND
 508416	Molecular Diagnostics Laboratory; Catalan Institute of Oncology	ESP
 508417	Immunodeficiencies; INSTITUTO NACIONAL DE PEDIATRIA	MEX
-508418	Molecular and Bioinformatics Technologies  Lab; AOU Meyer	ITA
+508418	Neuroscience and Human Genetics Department; Aou Meyer	ITA
 508419	Maternalfetal Medicine, Genetics and Reproduction; University Hospital Virgen del Rocio/CIBERER	ESP
 508420	Hacettepe Pediatric Genetics Laboratory; Hacettepe University	TUR
 508426	Department of Medical Genetics; Tarbiat Modares University	IRN
@@ -2838,6 +2838,7 @@
 509324	Department of Developmental Neurology; Medical University of Gdansk	POL
 509325	DECIPHERD-UDD; Universidad del Desarrollo	CHL
 509326	Biochemistry And Molecular Medicine, Center For Genetics And Inherited Diseases; Taibah University	SAU
+509328	Institute Of Liver Studies; NHS South East Genomic Laboratory Hub	GBR
 509333	Obstetrics and Gynecology Department; Johns Hopkins School Of Medicine	USA
 509334	Department of Gastroenterological Surgery; Kumamoto University	JPN
 509335	Medical Genetics Laboratory; Etlik City Hospital	TUR
@@ -2904,7 +2905,7 @@
 509442	Centro De Biociências; Universidade Federal do Rio Grande do Norte	BRA
 509443	Thompson Institute; University of the Sunshine Coast	AUS
 509444	Dept Of Ophthalmology; Nagoya University	JPN
-509446	Ingles Laboratory; Garvan Institute of Medical Research	AUS
+509446	Ingles Lab; Garvan Institute Of Medical Research	AUS
 509447	Rare Disease Genomics Group; St George's University of London	GBR
 509449	Department of Medical Genetics; Erciyes University Faculty of Medicine	TUR
 509450	Williams Lab; Columbia University Irving Medical Center	USA
@@ -2957,6 +2958,7 @@
 509529	All of Us Research Program; National Institutes of Health	USA
 509530	Muscle and Diseases Team; Institut de Génétique et Biologie Moléculaire et Cellulaire	FRA
 509532	Shanghai Key Laboratory of Birth Defects; Children's Hospital of Fudan University	CHN
+509533	Molecular Genetics McLendon Clinical Laboratories; University of North Carolina at Chapel Hill	USA
 509534	Department of Cardiovascular Medicine; The University of Tokyo, Graduate School of Medicine	JPN
 509535	Yang Lab; Women and Children's Hospital Affiliated to Xiamen University	CHN
 509539	NHS Central & South Genomic Laboratory Hub	GBR
@@ -3050,7 +3052,7 @@
 509702	Laboratoire de Génome Humain et Maladies Multifactorielles; Monastir Universite	TUN
 509703	Department of Immunology; Beijing Children's Hospital of Capital Medical University	CHN
 509704	Hunan Provincial Maternal and Child Health Care Hospital	CHN
-509705	The Clinical Immunogenomics Research Consortium Australasia; Garvan Institute of Medical Research	AUS
+509705	The Clinical Immunogenomics Research Consortium Australasia; Garvan Institute Of Medical Research	AUS
 509706	Chongqing Key Laboratory of Prevention and Treatment of Major Blinding Diseases; The First Affiliated Hospital of Chongqing Medical University	CHN
 509708	Faculty of Engineering and Natural Sciences; Biruni University	TUR
 509710	School of Medicine and Health Sciences; Universidad del Rosario	COL
@@ -3370,6 +3372,7 @@
 510280	Brais Lab; Montreal Neurological Institute	CAN
 510281	Department of Neurology; Xi'an Children's Hospital	CHN
 510283	Keimyung University Dongsan Hospital; Keimyung University School of Medicine	KOR
+510284	Azin Medical Genetics Lab	IRN
 510285	Human Molecular Genetics Lab; International Islamic University	PAK
 510286	Exogen Genetic Diagnosis; Exogene	IRQ
 510287	Genelabs Medical  (pvt) Ltd	LKA
@@ -3406,6 +3409,7 @@
 510335	Federal Scientific and Clinical Center for Children and Adolescents; Federal Medical and Biological Agency of Russia	RUS
 510336	Pediatric Lab; The First Affiliated Hospital of Bengbu Medical College	CHN
 510337	Department of Genomic Medicine; Clinical Hospital Center Rijeka, Croatia	HRV
+510340	Egypt Genome Project	EGY
 510341	Department of Pediatrics, Affiliated Hospital of Jining Medical University; Jining Medical University	CHN
 510342	Department of Paediatrics; Damascus University	SYR
 510343	Endocrinology, Genetics and Metabolism Department; Children's Hospital of Nanjing Medical University	CHN
@@ -3510,6 +3514,7 @@
 510522	Department of Surgery; Hoshi General Hospital	JPN
 510523	Organ Transplant Department; The First Affiliated Hospital of Guangzhou Medical University	CHN
 510524	Department of Neuromuscular Research; National Center of Neurology and Psychiatry	JPN
+510528	Department of Pediatric Endocrinology; Shriners Hospitals for Children - Mexico City	MEX
 510529	Department of Pediatric Neurology; The Second Affiliated Hospital of Wenzhou Medical University	CHN
 510530	Department of Nephrology; Hangzhou First People's Hospital Tonglu Campus	CHN
 510532	Cardiology Care Unit; Affiliated Hospital of Jining Medical University	CHN
@@ -3525,6 +3530,7 @@
 510547	Department of Nephrology; People's Hospital of Suzhou New District	CHN
 510550	ClinGen Hemoglobinopathy Variant Curation Expert Panel; ClinGen	USA
 510551	Neonatal Intensive Care Unit, Shangrao Critical Neonatal Care and Rescue Center; Shangrao Maternal and Child Health Hospital	CHN
+510553	Laboratory of Cytogenetics, Molecular Genetics and Reproductive Biology; Farhat Hached University Hospital	TUN
 510554	Clinical Genetics Laboratory; Makassed Hospital	ISR
 510557	Central Laboratory; Shanxi Provincial Cancer Hospital	CHN
 510558	Department of Medical Genetics; All India Institute of Medical Sciences, Bhopal	IND
@@ -3533,6 +3539,7 @@
 510565	Department of Medicine; Jordan University of Science and Technology	JOR
 510568	Division of Clinical Immunology and Allergy; Necmettin Erbakan University, Faculty of Medicine	TUR
 510571	Department of Genomics; Institute of Hematology and Blood Transfusion	CZE
+510572	Department of Ophthalmology; Seoul National University Bundang Hospital	KOR
 510573	Department of Clinical Genetics; Tokyo Metropolitan Children's Medical Center	JPN
 510576	Laboratory of Inborn Errors of Immunity; KU Leuven	BEL
 510577	Avery Lab; Oakland University	USA
@@ -3542,7 +3549,9 @@
 510582	Chongqing Key Laboratory of Child Rare Diseases in Infection and Immunity; Children’s Hospital of Chongqing Medical University	CHN
 510583	Department of Pediatrics and Child Health; Lancet General Hospital	ETH
 510584	Diller/Parad Lab; Dana-Farber/Harvard Cancer Center	USA
+510586	Division of Clinical Genetics, Department of Pediatrics; Seoul National University Children's Hospital	KOR
 510589	Nephrology Department, Shuyang Hospital of TCM; Shuyang Hospital of Traditional Chinese Medicine	CHN
+510591	Department of Cellular and Molecular Research; National Cancer Centre Singapore, SingHealth	SGP
 510592	Department of Nephrology; Beijing Luhe Hospital, Capital Medical University	CHN
 510593	Goodfire Ai	USA
 510595	Department of Medical Genetics; Unidade Local de Saúde de Coimbra	PRT
@@ -3563,14 +3572,17 @@
 510623	Department of Medical Genetics and Oncogenetics; Mohammed VI University Hospital, Faculty of Medicine and Pharmacy, Tangier, Morocco	MAR
 510624	Department of Dermatology; Dermatology Hospital of Fuzhou	CHN
 510626	Cytogenetics and Molecular Genetics, Faculty of Medicine; University of Thessaly	GRC
+510627	Department of Neurology, Faculty of Medicine; Pavol Jozef Safarik University	SVK
 510628	Pediatric Orthopedics; West China Second University Hospital, Sichuan University	CHN
 510629	Human Genetics Laboratory, Genetic Resources Institute; Ministry of Science and Education of Azerbaijan	AZE
 510632	Département de biologie moléculaire et de génétique – Genomaf (Génome africain); Anoual Centre	MAR
+510634	Department of Ophthalmology, Graduate School of Medicine; The University of Osaka	JPN
 510635	Clinical Research Development Center; Iran University of Medical Sciences (IUMS)	IRN
 510636	Genetic Centre; IVF Riga Clinic	LVA
 510637	Department of Cardiology, West China Hospital; Sichuan University	CHN
 510640	Laboratorio de Bioquimica y Biologia Oral, Instituto de Investigacion en Ciencias Odontologicas (ICOD), Facultad de Odontologia; Universidad de Chile	CHL
 510644	Clinical Genetics Laboratory; CHA University	KOR
+510649	Bioinformatics and Research; Sequencing.com	USA
 510651	Department of Medical Genetics; Ordu University Medical School Training and Research Hospital	TUR
 510652	The Genome Center; Genome International	PSE
 510653	DNA Diagnostik Hamburg MVZ GbR; DNA Diagnostik Hamburg MVZ GbR	DEU
@@ -3646,6 +3658,7 @@
 510789	Clinical Genomics Center, Faculty of Medicine; Alexandria University	EGY
 510792	Department of Nephrology, Rheumatology and Immunology; Dalian Women and Children's Medical Center	CHN
 510794	Department of Medical Immunology; Beni Messous University Hospital Center	DZA
+510801	Systems Biology Laboratory, Department of Convergent Bioscience and Informatics; Chungnam National University	KOR
 510802	Department of Pediatrics; University of Yamanashi	JPN
 510806	Medcare Vitiligo Treatment and Research Unit; Medcare Dermatology Clinic	VNM
 510809	Service de Médecine Génomique des Maladies de Système et d'Organe; AP-HP, Hôpital Cochin	FRA
@@ -3654,22 +3667,34 @@
 510816	Department of Medicine; Jawaharlal Institute of Postgraduate Medical Education & Research	IND
 510819	ClinGen Peroxisomal Disorders Variant Curation Expert Panel; ClinGen	USA
 510822	Pediatrics; Krishna Vikash Hospital Bargarh	IND
+510823	Hema; HEMA – Genetic and Molecular Diagnostic Laboratory	ARG
 510825	Centre for Vision Research; Duke-NUS Medical School	SGP
 510826	Genetic Diseases Diagnosis and Evaluation Center; Izmir City Hospital	TUR
 510831	Department of Laboratory Medicine; The Third Affiliated Hospital of Zhengzhou University	CHN
+510834	Department of Neurology; The 980th Hospital of the People's Liberation Army Joint Logistics Support Force	CHN
 510835	Environment, Water and Renewable Energy Research and Technology Center; Scientific Reserach Commission	IRQ
+510837	Cancer Genome Medicine Section; Ehime Prefectural Central Hospital	JPN
+510838	Laboratoire de Cytologie Clinique, Cytogénétique, Biologie de La Reproduction Et Du Développement Humain; Hôpital Aristide Le Dantec	SEN
+510842	Study Center for Immunodeficiencies; Assistance Publique - Hôpitaux de Paris	FRA
+510845	Science and Education Division; Hunan Jiahui Genetics Hospital	CHN
 510847	Pediatrics; Fukuoka University	JPN
 510848	Department of Neurology; Peking University Third Hospital	CHN
+510849	Laboratory of Genetics, Department of Medicine, DUTH; Democritus University of Thrace	GRC
 510853	Department of Neurology; Shanghai Sixth People’s Hospital Affiliated to Shanghai Jiao Tong University School of Medicine	CHN
 510857	Department of Medical Genetics; School of Basic Medical Sciences, Southern Medical University	CHN
 510859	Department of Pathophysiology and Transplantation,  Dino Ferrari Center; University of Milan	ITA
 510863	Department of Neurosurgery; Chungnam National University Sejong Hospital	KOR
 510864	Department of Medical Genetics, Puai Medical College; Shaoyang University	CHN
 510865	Reproductive Medicine Center; Shanghai First Maternity and Infant Hospital	CHN
+510868	Department of Pathophysiology; School of Medicine, St. George's University	GRD
 510871	Center of Medical Genetics; The Affiliated Northwest Women's and Children's Hospital of Xi'an Jiaotong University Health Science Center	CHN
 510872	Department of Pediatric Rehabilitation; The First Affiliated Hospital of Zhejiang Chinese Medical University	CHN
+510876	Department of Medical Genetics; Hatay Education and Research Hospital	TUR
 510881	Center for Virology of Infectious and Tropical Diseases (CVMIT); Mohammed V Military Teaching Hospital	MAR
 510884	Department of Neurology; Shantou Central Hospital	CHN
 510885	Center for Cardiovascular Research, The Research Institute; Nationwide Children's Hospital	USA
-510892	Clingen Leukodystrophy and Leukoencephalopathy Variant Curation Expert Panel; ClinGen	USA
+510892	ClinGen Leukodystrophy and Leukoencephalopathy Variant Curation Expert Panel; ClinGen	USA
+510894	Molecular Diagnostics Laboratory; National Children's Hospital of Costa Rica	CRI
+510896	Medical Genetic Diagnosis and Therapy Center; Fujian Maternity and Child Health Hospital	CHN
 510899	Department of Child Neurology; NHO Nishiniigata Chuo Hospital	JPN
+510909	Genetics Institute; Soroka Medical Center	ISR
